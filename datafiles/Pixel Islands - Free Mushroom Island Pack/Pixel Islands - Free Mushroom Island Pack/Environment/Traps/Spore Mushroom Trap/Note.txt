@@ -1,0 +1,1 @@
+This sprite is for a mushroom trap that fires a spore cloud explosion when stepped on. Once the spore_mushroom_trap animation is finished, display the spore_mushroom_trap_explosion animation above it to give the impression of the mushroom "shooting" a spore cloud.

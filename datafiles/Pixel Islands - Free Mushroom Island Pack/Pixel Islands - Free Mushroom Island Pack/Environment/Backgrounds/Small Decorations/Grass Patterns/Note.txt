@@ -1,0 +1,1 @@
+You can scatter these grass formations around the world to add some detail apart from the grass included in the background tileset. They weren't included in the tileset itself since then they would be repeated too much.

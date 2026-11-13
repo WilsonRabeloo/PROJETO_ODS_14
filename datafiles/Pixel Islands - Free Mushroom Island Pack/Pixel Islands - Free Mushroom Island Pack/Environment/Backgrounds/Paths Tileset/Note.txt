@@ -1,0 +1,1 @@
+If you use Game Maker Studio 2, use the _GMS2 version of the tileset. Else, use the normal version. If you use Godot, you can download an example project with this tileset pre-configured for your convenience!

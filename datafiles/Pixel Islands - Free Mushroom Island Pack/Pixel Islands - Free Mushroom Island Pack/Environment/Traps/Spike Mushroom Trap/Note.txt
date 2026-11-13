@@ -1,0 +1,1 @@
+This sprite is for a mushroom trap that shoots 4 spikes when stepped on - in the game engine, use the mushroom_trap_spikes.png sprite for the projectiles that will be spawned during the animation of the trap - at the frame when the spikes disappear from the trap's sprite, make the individual spikes sprites visible to 'replace' them with the actual projectiles.
