@@ -5,6 +5,15 @@ frame_ondas = 0;
 velx = 0
 vely = 0
 
+cima = 0
+baixo = 0 
+esq = 0
+dir =0
+
+global.podemexe = true
+
+bagulho = noone
+    
 
 var _layer = layer_tilemap_get_id("tl_chao");
 colisoes = [_layer];
@@ -12,13 +21,14 @@ colisoes = [_layer];
 
 
 inputs = function(){
-    
-    cima = keyboard_check(ord("W"));
-    baixo = keyboard_check(ord("S"));
-    esq = keyboard_check(ord("A"));
-    dir = keyboard_check(ord("D"));
-    
-    
+  
+    if global.podemexe{  
+        
+         cima = keyboard_check(ord("W"));
+         baixo = keyboard_check(ord("S"));
+         esq = keyboard_check(ord("A"));
+         dir = keyboard_check(ord("D"));
+    }
     
 }
 
@@ -61,3 +71,45 @@ troca_lados = function(){
 
 ondas = instance_create_depth(x, y, depth + 1, obj_ondas);
 ondas.barco = id;
+
+pescaria = function(){
+    
+    if bagulho = noone{
+        
+        if keyboard_check_pressed(ord("R")){
+            
+            global.podemexe = false
+            var lado
+            var _cam = view_camera[0];
+            var _meio = camera_get_view_x(_cam) + camera_get_view_width(_cam) / 2;
+
+            lado = (x < _meio) ? -1 : 1;
+           // if x>
+            
+            
+           bagulho = instance_create_depth(x-128*lado,y+64,depth,obj_pesca)
+            
+            
+        }
+        
+        
+        
+    } else{
+        
+        if bagulho.points>300{
+            
+            global.podemexe = true;
+            instance_destroy(bagulho);
+            bagulho = noone
+            show_message("pabens ganho pexe");
+            
+        }
+        
+        
+        
+    }
+    
+    
+    
+    
+}
