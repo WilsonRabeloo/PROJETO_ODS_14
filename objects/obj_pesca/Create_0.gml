@@ -7,11 +7,16 @@ criar_bloco = function(){
 
 criar_bloco()
 
+randomise()
+item = choose("peixe_azul","peixe_vermelho","antena","pc","saco","peixe_amarelo");
+item_aq = obter_item(item)
+
+
 criar_coisa_pescada = function (){
     
     
     coisa = instance_create_depth(x,y-54,depth-1,obj_pescado)
-    coisa.sprite_index = spr_peixe1
+    coisa.sprite_index = item_aq.sprite;
     
 }
 
@@ -31,3 +36,4 @@ subir_pontos = function() {
         }
     }
 };
+

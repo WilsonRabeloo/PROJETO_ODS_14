@@ -1,0 +1,106 @@
+
+
+function obter_item(_id) {
+    switch (_id) {
+        case "peixe_azul":
+            return {
+                id: "peixe_azul",
+                nome: "Peixe Azul",
+                tipo: "peixe",
+                valor: 10,
+                tempo_tratamento: 30,
+                sprite: spr_peixe2,
+                peso: 3
+            };
+
+        case "peixe_vermelho":
+            return {
+                id: "peixe_vermelho",
+                nome: "Peixe Vermelho",
+                tipo: "peixe",
+                valor: 10,
+                tempo_tratamento: 60,
+                sprite: spr_peixe1,
+                peso: 4
+            };
+            
+        case "peixe_amarelo":
+            return {
+                id: "peixe_amarelo",
+                nome: "Peixe Amarelo",
+                tipo: "peixe",
+                valor: 10,
+                tempo_tratamento: 120,
+                sprite: spr_peixe3,
+                peso: 5
+            };    
+
+        case "antena":
+            return {
+                id: "antena",
+                nome: "Antena Parabólica",
+                tipo: "sucata",
+                valor: 5,
+                tempo_tratamento: 0,
+                sprite: spr_lixo_1,
+                peso: 10
+            };
+            
+        case "saco":
+            return {
+                id: "saco",
+                nome: "Saco de Lixo",
+                tipo: "sucata",
+                valor: 5,
+                tempo_tratamento: 0,
+                sprite: spr_lixo2,
+                peso: 5
+            };    
+        case "pc":
+            return {
+                id: "pc",
+                nome: "Computador",
+                tipo: "sucata",
+                valor: 5,
+                tempo_tratamento: 0,
+                sprite: spr_lixo3,
+                peso: 5
+            };    
+    }
+
+    return undefined;
+}
+
+
+function inventario_peso()
+{
+    var total = 0;
+
+    for (var i = 0; i < array_length(global.inventario); i++)
+    {
+        total += global.inventario[i].peso;
+    }
+
+    return total;
+}
+
+
+function inventario_adicionar(_id)
+{
+    var item = obter_item(_id);
+
+    if is_undefined(item) return false;
+
+    if inventario_peso() + item.peso > global.peso_maximo
+    {
+        return false;
+    }
+
+    array_push(global.inventario, item);
+
+    return true;
+}
+
+
+
+

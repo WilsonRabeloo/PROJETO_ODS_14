@@ -10,6 +10,17 @@ baixo = 0
 esq = 0
 dir =0
 
+alp_exc = 0
+timer_ativar = game_get_speed(gamespeed_fps) * 5
+timer_fisgar = game_get_speed(gamespeed_fps) * irandom_range(10,40)
+
+pode_pesca = true
+
+conteceno = false
+
+
+
+
 global.podemexe = true
 
 bagulho = noone
@@ -76,7 +87,7 @@ pescaria = function(){
     
     if bagulho = noone{
         
-        if keyboard_check_pressed(ord("R")){
+        if keyboard_check_pressed(ord("R")) and pode_pesca == true{
             
             global.podemexe = false
             var lado
@@ -99,11 +110,58 @@ pescaria = function(){
         if bagulho.points>300{
             
             global.podemexe = true;
+            array_push(global.inventario,bagulho.item)
             instance_destroy(bagulho);
             bagulho = noone
+            conteceno = 0
             show_message("pabens ganho pexe");
             
         }
+        
+        
+        
+    }
+    
+}
+
+fisgar = function()
+{
+    
+    
+    if timer_fisgar>0 and conteceno == false{
+        
+        timer_fisgar--
+        
+    }
+    
+    if timer_fisgar<=0{
+        
+        conteceno = true
+        alp_exc = 1
+        timer_ativar--
+        pode_pesca = true
+        
+        if keyboard_check_pressed(ord("R")){
+            
+            //pescaria()
+            timer_fisgar = game_get_speed(gamespeed_fps) * irandom_range(10,35)
+            timer_ativar =  game_get_speed(gamespeed_fps) * 4
+            alp_exc = 0
+            
+            
+        }
+        
+        if  timer_ativar<0{
+            
+            timer_fisgar = game_get_speed(gamespeed_fps) * irandom_range(10,35)
+            timer_ativar =  game_get_speed(gamespeed_fps) * 4
+            alp_exc = 0
+            conteceno = 0
+            
+            
+        }
+        
+        
         
         
         
