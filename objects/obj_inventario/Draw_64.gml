@@ -1,4 +1,6 @@
-if !menu_aberto exit;
+if !global.menu_aberto exit;
+
+draw_set_font(fnt_teste)
 
 // Fundo do menu
 //draw_set_color(c_black);
@@ -51,6 +53,28 @@ if aba == 0
         peso_total += item.peso;
 
         var yy = menu_y + 70 + i * altura_item;
+        
+        //isso é algo
+        var mx = device_mouse_x_to_gui(0);
+        var my = device_mouse_y_to_gui(0);
+
+       if point_in_rectangle(mx, my,
+           menu_x + 5, yy,
+           menu_x + menu_largura - 5, yy + altura_item)
+       {
+           draw_set_color(c_white);
+           draw_set_alpha(0.25);
+       
+           draw_rectangle(
+               menu_x + 5, yy,
+               menu_x + menu_largura - 5, yy + altura_item,
+               false
+           );
+       
+           draw_set_alpha(1);
+           draw_set_color(c_white);
+       }
+        
 
         // Sprite
         draw_sprite_stretched(
@@ -102,3 +126,4 @@ if aba == 1
 
 draw_set_color(c_white);
 draw_set_alpha(1);
+draw_set_font(-1);

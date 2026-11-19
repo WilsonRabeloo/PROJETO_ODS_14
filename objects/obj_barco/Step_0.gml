@@ -8,7 +8,7 @@ troca_lados();
 
 pescaria();
 
-//fisgar();
+fisgar();
 
 show_debug_message(timer_fisgar)
 show_debug_message(timer_ativar)

@@ -78,7 +78,8 @@ function inventario_peso()
 
     for (var i = 0; i < array_length(global.inventario); i++)
     {
-        total += global.inventario[i].peso;
+        var _b = obter_item(global.inventario[i])
+        total += _b.peso;
     }
 
     return total;
@@ -96,7 +97,7 @@ function inventario_adicionar(_id)
         return false;
     }
 
-    array_push(global.inventario, item);
+    array_push(global.inventario, _id);
 
     return true;
 }

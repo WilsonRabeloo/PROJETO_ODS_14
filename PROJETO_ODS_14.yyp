@@ -25,15 +25,16 @@
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"gp_barco","folderPath":"folders/Sprites/gp_barco.yy","name":"gp_barco","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"gp_cenario","folderPath":"folders/Sprites/gp_cenario.yy","name":"gp_cenario","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"gp_efeito","folderPath":"folders/Sprites/gp_efeito.yy","name":"gp_efeito","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"gp_lixos","folderPath":"folders/Sprites/gp_lixos.yy","name":"gp_lixos","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"gp_peixe","folderPath":"folders/Sprites/gp_peixe.yy","name":"gp_peixe","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"gp_pesca","folderPath":"folders/Sprites/gp_pesca.yy","name":"gp_pesca","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"gp_efeito","folderPath":"folders/Sprites/gp_efeito.yy","name":"gp_efeito","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Tile Sets","folderPath":"folders/Tile Sets.yy","name":"Tile Sets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Timelines","folderPath":"folders/Timelines.yy","name":"Timelines","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
     {"link":"io.gamemaker.gm_filter_underwater-1.0.0","name":"io.gamemaker.gm_filter_underwater-1.0.0","path":"io.gamemaker.gm_filter_underwater-1.0.0.yyp",},
+    {"link":"io.gamemaker.sdfshaders-1.0.0","name":"io.gamemaker.sdfshaders-1.0.0","path":"io.gamemaker.sdfshaders-1.0.0.yyp",},
   ],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"bob.aseprite","CopyToMask":-1,"filePath":"datafiles/Pixel Islands - Free Mushroom Island Pack/Pixel Islands - Free Mushroom Island Pack/Characters/Bob","name":"bob.aseprite","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
@@ -173,7 +174,9 @@
   },
   "name":"PROJETO_ODS_14",
   "resources":[
+    {"id":{"name":"fnt_teste","path":"fonts/fnt_teste/fnt_teste.yy",},},
     {"id":{"name":"obj_barco","path":"objects/obj_barco/obj_barco.yy",},},
+    {"id":{"name":"obj_controlador_peixe","path":"objects/obj_controlador_peixe/obj_controlador_peixe.yy",},},
     {"id":{"name":"obj_inventario","path":"objects/obj_inventario/obj_inventario.yy",},},
     {"id":{"name":"obj_ondas","path":"objects/obj_ondas/obj_ondas.yy",},},
     {"id":{"name":"obj_pesca","path":"objects/obj_pesca/obj_pesca.yy",},},

@@ -14,7 +14,7 @@ alp_exc = 0
 timer_ativar = game_get_speed(gamespeed_fps) * 5
 timer_fisgar = game_get_speed(gamespeed_fps) * irandom_range(10,40)
 
-pode_pesca = true
+pode_pesca = false
 
 conteceno = false
 
@@ -110,11 +110,21 @@ pescaria = function(){
         if bagulho.points>300{
             
             global.podemexe = true;
-            array_push(global.inventario,bagulho.item)
+            
+            if inventario_adicionar(bagulho.item)
+            {
+               show_message("Pabens ganho pexe");
+            }
+            else
+            {
+               show_message("Inventário cheio!");
+            }
+            
+            
             instance_destroy(bagulho);
             bagulho = noone
             conteceno = 0
-            show_message("pabens ganho pexe");
+            //show_message("pabens ganho pexe");
             
         }
         
@@ -128,7 +138,7 @@ fisgar = function()
 {
     
     
-    if timer_fisgar>0 and conteceno == false{
+    if timer_fisgar>0 and conteceno == false and !global.menu_aberto{
         
         timer_fisgar--
         
