@@ -5,6 +5,6 @@ peixe = obter_item(pxe);
 
 timer = game_get_speed(gamespeed_fps)*peixe.tempo_tratamento;
 
-show_message(peixe.nome)
+//show_message(peixe.nome)
 
 persistent = true

@@ -46,8 +46,17 @@ inputs = function(){
 
 aplica_vel = function(){
     
-    vely = (baixo-cima)*vel;
-    velx = (dir-esq)*vel;
+    if global.podemexe{
+       vely = (baixo-cima)*vel;
+       velx = (dir-esq)*vel;
+    }
+    else{
+        
+       vely = 0
+       velx = 0
+        
+        
+    }
     
     //move_and_collide(
 }
@@ -85,7 +94,7 @@ ondas.barco = id;
 
 pescaria = function(){
     
-    if bagulho = noone{
+    if bagulho == noone{
         
         if keyboard_check_pressed(ord("R")) and pode_pesca == true{
             
@@ -98,8 +107,9 @@ pescaria = function(){
            // if x>
             
             
-           bagulho = instance_create_depth(x-128*lado,y+64,depth,obj_pesca)
-            
+           bagulho = instance_create_depth(x-128*lado,y+64,depth,obj_pesca) 
+           bagulho.x =  x-128*lado
+           bagulho.y =  y+64
             
         }
         
@@ -113,11 +123,11 @@ pescaria = function(){
             
             if inventario_adicionar(bagulho.item)
             {
-               show_message("Pabens ganho pexe");
+               dialogo_aviso("item/peixe obtido!");
             }
             else
             {
-               show_message("Inventário cheio!");
+               dialogo_aviso("Inventário cheio!");
             }
             
             
@@ -136,9 +146,16 @@ pescaria = function(){
 
 fisgar = function()
 {
+     if (inventario_peso() >= global.peso_maximo)
+    {
+        alp_exc = 0;
+        pode_pesca = false;
+
+        return;
+    }
     
     
-    if timer_fisgar>0 and conteceno == false and !global.menu_aberto{
+    if timer_fisgar>0 and conteceno == false and !global.menu_aberto {
         
         timer_fisgar--
         
@@ -177,6 +194,29 @@ fisgar = function()
         
     }
     
+    
+    
+    
+}
+
+teste = function(){
+    
+    if (inventario_peso()>=global.peso_maximo){
+    
+    draw_set_halign(fa_center) 
+    draw_set_valign(fa_middle)
+
+    draw_set_font(fnt_teste);
+    draw_set_colour(c_black);
+    
+    draw_text_transformed(x-1,y-65,"a carga está cheia, nada será fisgado",0.5,0.5,0);
+    draw_set_color(c_white);
+    draw_text_transformed(x,y-64,"a carga está cheia, nada será fisgado",0.5,0.5,0);
+    draw_set_font(-1); 
+    draw_set_halign(-1) 
+    draw_set_valign(-1)
+    
+}
     
     
     

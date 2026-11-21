@@ -102,6 +102,41 @@ function inventario_adicionar(_id)
     return true;
 }
 
+function adicionar_pontos_limpeza(_quantidade)
+{
+    if (_quantidade <= 0)
+        return false;
 
+    global.pontos_limpeza += _quantidade;
 
+    return true;
+}
+
+function aquario_liberar(_indice)
+{
+    if (_indice < 0 || _indice >= array_length(global.aquario))
+        return false;
+
+    var controle = global.aquario[_indice];
+
+    if (!instance_exists(controle))
+        return false;
+
+    if (controle.timer > 0)
+        return false;
+
+    // Pontuação pela recuperação do peixe
+    adicionar_pontos_limpeza(10);
+
+    // Destrói o controlador
+    with (controle)
+    {
+        instance_destroy();
+    }
+
+    // Remove do aquário
+    array_delete(global.aquario, _indice, 1);
+
+    return true;
+}
 
