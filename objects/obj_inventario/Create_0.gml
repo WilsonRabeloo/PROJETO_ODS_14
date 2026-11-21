@@ -1,5 +1,6 @@
 //global.inventario = [];
 
+
 global.inventario = ["peixe_vermelho","antena","pc"];
 global.aquario = []
 global.peso_maximo = 50;
@@ -44,30 +45,30 @@ mover_para_aquario = function(_i){
 }
 
 
-function aquario_liberar(_indice)
-{
-    // Verifica se o índice é válido
-    if (_indice < 0 || _indice >= array_length(global.aquario))
-        return false;
-
-    var controle = global.aquario[_indice];
-
-    // Verifica se o controlador ainda existe
-    if (!instance_exists(controle))
-        return false;
-
-    // O peixe ainda está em recuperação
-    if (controle.timer > 0)
-        return false;
-
-    // Destrói o controlador persistente
-    with (controle)
-    {
-        instance_destroy();
-    }
-
-    // Remove sua referência do array
-    array_delete(global.aquario, _indice, 1);
-
-    return true;
-}
+//function aquario_liberar(_indice)
+//{
+    //// Verifica se o índice é válido
+    //if (_indice < 0 || _indice >= array_length(global.aquario))
+        //return false;
+//
+    //var controle = global.aquario[_indice];
+//
+    //// Verifica se o controlador ainda existe
+    //if (!instance_exists(controle))
+        //return false;
+//
+    //// O peixe ainda está em recuperação
+    //if (controle.timer > 0)
+        //return false;
+//
+    //// Destrói o controlador persistente
+    //with (controle)
+    //{
+        //instance_destroy();
+    //}
+//
+    //// Remove sua referência do array
+    //array_delete(global.aquario, _indice, 1);
+//
+    //return true;
+//}

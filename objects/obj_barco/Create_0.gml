@@ -1,4 +1,6 @@
 
+
+
 vel = 4
 frame_ondas = 0;
 
@@ -221,3 +223,4 @@ teste = function(){
     
     
 }
+

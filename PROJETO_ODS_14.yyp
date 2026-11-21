@@ -185,6 +185,7 @@
     {"id":{"name":"obj_vara","path":"objects/obj_vara/obj_vara.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"scr_dialogo","path":"scripts/scr_dialogo/scr_dialogo.yy",},},
+    {"id":{"name":"scr_inicializacao","path":"scripts/scr_inicializacao/scr_inicializacao.yy",},},
     {"id":{"name":"scr_itens","path":"scripts/scr_itens/scr_itens.yy",},},
     {"id":{"name":"spr_agua","path":"sprites/spr_agua/spr_agua.yy",},},
     {"id":{"name":"spr_barco_b","path":"sprites/spr_barco_b/spr_barco_b.yy",},},
