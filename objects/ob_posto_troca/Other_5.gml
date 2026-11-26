@@ -1,0 +1,1 @@
+global.posto_aberto = false;

@@ -170,11 +170,12 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"PROJETO_ODS_14",
   "resources":[
     {"id":{"name":"fnt_teste","path":"fonts/fnt_teste/fnt_teste.yy",},},
+    {"id":{"name":"ob_posto_troca","path":"objects/ob_posto_troca/ob_posto_troca.yy",},},
     {"id":{"name":"obj_barco","path":"objects/obj_barco/obj_barco.yy",},},
     {"id":{"name":"obj_controlador_peixe","path":"objects/obj_controlador_peixe/obj_controlador_peixe.yy",},},
     {"id":{"name":"obj_dialogo","path":"objects/obj_dialogo/obj_dialogo.yy",},},
@@ -187,6 +188,7 @@
     {"id":{"name":"scr_dialogo","path":"scripts/scr_dialogo/scr_dialogo.yy",},},
     {"id":{"name":"scr_inicializacao","path":"scripts/scr_inicializacao/scr_inicializacao.yy",},},
     {"id":{"name":"scr_itens","path":"scripts/scr_itens/scr_itens.yy",},},
+    {"id":{"name":"scr_posto_ui","path":"scripts/scr_posto_ui/scr_posto_ui.yy",},},
     {"id":{"name":"spr_agua","path":"sprites/spr_agua/spr_agua.yy",},},
     {"id":{"name":"spr_barco_b","path":"sprites/spr_barco_b/spr_barco_b.yy",},},
     {"id":{"name":"spr_barco_bd","path":"sprites/spr_barco_bd/spr_barco_bd.yy",},},
