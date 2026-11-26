@@ -1,3 +1,5 @@
+if (variable_global_exists("posto_aberto") && global.posto_aberto) exit;
+
 inputs()
 
 aplica_vel()
