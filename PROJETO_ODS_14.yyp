@@ -170,7 +170,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"PROJETO_ODS_14",
   "resources":[
@@ -178,6 +178,8 @@
     {"id":{"name":"ob_posto_troca","path":"objects/ob_posto_troca/ob_posto_troca.yy",},},
     {"id":{"name":"obj_barco","path":"objects/obj_barco/obj_barco.yy",},},
     {"id":{"name":"obj_controlador_peixe","path":"objects/obj_controlador_peixe/obj_controlador_peixe.yy",},},
+    {"id":{"name":"obj_aquario","path":"objects/obj_aquario/obj_aquario.yy",},},
+    {"id":{"name":"obj_aquario_peixe","path":"objects/obj_aquario_peixe/obj_aquario_peixe.yy",},},
     {"id":{"name":"obj_dialogo","path":"objects/obj_dialogo/obj_dialogo.yy",},},
     {"id":{"name":"obj_inventario","path":"objects/obj_inventario/obj_inventario.yy",},},
     {"id":{"name":"obj_ondas","path":"objects/obj_ondas/obj_ondas.yy",},},
@@ -185,6 +187,7 @@
     {"id":{"name":"obj_pescado","path":"objects/obj_pescado/obj_pescado.yy",},},
     {"id":{"name":"obj_vara","path":"objects/obj_vara/obj_vara.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"RoomAquario","path":"rooms/RoomAquario/RoomAquario.yy",},},
     {"id":{"name":"scr_dialogo","path":"scripts/scr_dialogo/scr_dialogo.yy",},},
     {"id":{"name":"scr_inicializacao","path":"scripts/scr_inicializacao/scr_inicializacao.yy",},},
     {"id":{"name":"scr_itens","path":"scripts/scr_itens/scr_itens.yy",},},
@@ -227,6 +230,7 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"RoomAquario","path":"rooms/RoomAquario/RoomAquario.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
