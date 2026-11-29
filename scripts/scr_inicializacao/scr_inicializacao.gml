@@ -9,3 +9,7 @@
     global.menu_aberto = false;
     global.dialogo_bloqueio = false;
     global.jogo_concluido = false;
+
+    if (!variable_global_exists("dinheiro")) global.dinheiro = 0;
+    if (!variable_global_exists("remedio_basico")) global.remedio_basico = 0;
+    if (!variable_global_exists("remedio_avancado")) global.remedio_avancado = 0;

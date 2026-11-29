@@ -1,4 +1,7 @@
 if (!variable_global_exists("posto_aberto")) global.posto_aberto = false;
+if (!variable_global_exists("dinheiro")) global.dinheiro = 0;
+if (!variable_global_exists("remedio_basico")) global.remedio_basico = 0;
+if (!variable_global_exists("remedio_avancado")) global.remedio_avancado = 0;
 
 menu_aberto = false;
 aba = 0;                
