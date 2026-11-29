@@ -140,3 +140,16 @@ function aquario_liberar(_indice)
     return true;
 }
 
+function aquario_aplicar_medicamento(_controle, _segundos)
+{
+    if (!instance_exists(_controle))
+        return false;
+
+    if (_controle.timer <= 0)
+        return false;
+
+    var _frames_reducao = game_get_speed(gamespeed_fps) * _segundos;
+    _controle.timer = max(0, _controle.timer - _frames_reducao);
+
+    return true;
+}
