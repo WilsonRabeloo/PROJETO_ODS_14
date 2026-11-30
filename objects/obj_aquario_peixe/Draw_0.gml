@@ -4,7 +4,7 @@ if (instance_exists(controlador) && controlador.timer > 0
 {
     draw_set_alpha(0.35);
     draw_set_color(c_lime);
-    draw_circle(x, y, 14, false);
+    draw_circle(x, y, 45, false);
 }
 
 draw_set_alpha(1);
@@ -18,7 +18,7 @@ draw_set_valign(fa_bottom);
 if (controlador.timer > 0)
 {
     draw_set_color(c_lime);
-    draw_text(x, y - 20, string(ceil(controlador.timer / room_speed)) + "S");
+    draw_text(x, y - 20, string(ceil(controlador.timer / game_get_speed(gamespeed_fps))) + "S");
 }
 else
 {

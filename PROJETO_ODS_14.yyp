@@ -170,7 +170,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"PROJETO_ODS_14",
   "resources":[
@@ -232,8 +232,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"RoomAquario","path":"rooms/RoomAquario/RoomAquario.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"RoomAquario","path":"rooms/RoomAquario/RoomAquario.yy",},},
     {"roomId":{"name":"rm_teste_aquario","path":"rooms/rm_teste_aquario/rm_teste_aquario.yy",},},
   ],
   "templateType":"game",

@@ -28,7 +28,7 @@ draw_rectangle(_x1_btn1, _y1, _x2_btn1, _y2, true);
 
 draw_set_color(c_white);
 draw_text((_x1_btn1 + _x2_btn1) * 0.5, _y1 + 20, remedios[0].nome + " (-10s)");
-draw_text((_x1_btn1 + _x2_btn1) * 0.5, _y1 + 44, "Qtd: " + string(estoque_remedio_1));
+draw_text((_x1_btn1 + _x2_btn1) * 0.5, _y1 + 44, "Qtd: " + string(global.estoque_remedio_1));
 
 // --- BOTAO 2: REMEDIO AVANCADO ---
 draw_set_color(remedio_selecionado == 2 ? c_teal : c_dkgray);
@@ -39,7 +39,7 @@ draw_rectangle(_x1_btn2, _y1, _x2_btn2, _y2, true);
 
 draw_set_color(c_white);
 draw_text((_x1_btn2 + _x2_btn2) * 0.5, _y1 + 20, remedios[1].nome + " (-25s)");
-draw_text((_x1_btn2 + _x2_btn2) * 0.5, _y1 + 44, "Qtd: " + string(estoque_remedio_2));
+draw_text((_x1_btn2 + _x2_btn2) * 0.5, _y1 + 44, "Qtd: " + string(global.estoque_remedio_2));
 
 // --- MENSAGEM DE FEEDBACK ACIMA DA BARRA ---
 if (mensagem_feedback != "") {

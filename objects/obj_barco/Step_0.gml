@@ -14,3 +14,5 @@ fisgar();
 
 show_debug_message(timer_fisgar)
 show_debug_message(timer_ativar)
+
+if keyboard_check_pressed(ord("Q")) room_goto(RoomAquario)

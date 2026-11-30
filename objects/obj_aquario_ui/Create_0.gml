@@ -2,8 +2,8 @@
 remedio_selecionado = 0;
 
 // Estoque provisorio isolado (ate alinhar com a dupla de vendas)
-estoque_remedio_1 = 3; // Basico (-10s)
-estoque_remedio_2 = 2; // Avancado (-25s)
+//global.estoque_remedio_1 = 3; // Basico (-10s)
+//global.estoque_remedio_2 = 2; // Avancado (-25s)
 
 // Configuracao dos 2 medicamentos
 remedios = [

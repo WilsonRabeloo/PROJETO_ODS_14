@@ -29,7 +29,7 @@ if (mouse_check_button_pressed(mb_left)) {
 
     // Clique no Botao 1 (Remedio Basico)
     if (point_in_rectangle(_mx, _my, _x1_btn1, _y1, _x2_btn1, _y2)) {
-        if (estoque_remedio_1 > 0) {
+        if (global.estoque_remedio_1 > 0) {
             remedio_selecionado = (remedio_selecionado == 1) ? 0 : 1;
         } else {
             mensagem_feedback = "Sem Remedio Basico no estoque!";
@@ -39,7 +39,7 @@ if (mouse_check_button_pressed(mb_left)) {
 
     // Clique no Botao 2 (Remedio Avancado)
     if (point_in_rectangle(_mx, _my, _x1_btn2, _y1, _x2_btn2, _y2)) {
-        if (estoque_remedio_2 > 0) {
+        if (global.estoque_remedio_2 > 0) {
             remedio_selecionado = (remedio_selecionado == 2) ? 0 : 2;
         } else {
             mensagem_feedback = "Sem Remedio Avancado no estoque!";
@@ -47,3 +47,5 @@ if (mouse_check_button_pressed(mb_left)) {
         }
     }
 }
+
+if keyboard_check_pressed(ord("Q")) room_goto(Room1);

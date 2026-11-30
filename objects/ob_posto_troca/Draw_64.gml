@@ -1,6 +1,13 @@
+
+draw_set_font(fnt_teste)
+
 if (perto && !menu_aberto) {
     draw_set_halign(fa_center);
-    draw_text(display_get_gui_width() / 2, display_get_gui_height() - 60, "E — negociar");
+    draw_set_color(c_black);
+    draw_text(display_get_gui_width() / 2 + 2, display_get_gui_height() - 58, "aperte (E) para negociar");
+    draw_set_colour(c_white);
+    
+    draw_text(display_get_gui_width() / 2, display_get_gui_height() - 60, "aperte (E) para negociar");
     draw_set_halign(fa_left);
 }
 
@@ -52,3 +59,5 @@ if (menu_aberto) {
     draw_set_halign(fa_left);
     draw_set_valign(fa_top);
 }
+
+draw_set_font(-1);

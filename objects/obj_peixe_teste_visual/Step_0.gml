@@ -28,9 +28,9 @@ if (mouse_check_button_pressed(mb_left)) {
                 if (aquario_aplicar_medicamento(controle, _segundos)) {
                     // Desconta do estoque provisorio
                     if (_ui.remedio_selecionado == 1) {
-                        _ui.estoque_remedio_1 = max(0, _ui.estoque_remedio_1 - 1);
+                        _ui.global.estoque_remedio_1 = max(0, _ui.global.estoque_remedio_1 - 1);
                     } else if (_ui.remedio_selecionado == 2) {
-                        _ui.estoque_remedio_2 = max(0, _ui.estoque_remedio_2 - 1);
+                        _ui.global.estoque_remedio_2 = max(0, _ui.global.estoque_remedio_2 - 1);
                     }
 
                     // Desmarca a selecao apos aplicar

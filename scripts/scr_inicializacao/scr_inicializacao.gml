@@ -9,3 +9,7 @@
     global.menu_aberto = false;
     global.dialogo_bloqueio = false;
     global.jogo_concluido = false;
+
+
+    global.estoque_remedio_1 = 3;
+    global.estoque_remedio_2 = 2;
