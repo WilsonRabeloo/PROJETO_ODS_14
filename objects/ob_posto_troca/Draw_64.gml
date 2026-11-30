@@ -44,14 +44,31 @@ if (menu_aberto) {
             draw_set_halign(fa_left);
         }
     } else {
-        draw_text(_px + 20, _py + 60, "Medicamentos (Pessoa B preenche)");
+        var _meds = posto_listar_medicamentos();
+        for (var i = 0; i < array_length(_meds); i++) {
+            var _m = _meds[i];
+            var _ly = _py + 50 + i * linha_h;
+            var _estoque = (_m.tipo == "basico") ? global.remedio_basico : global.remedio_avancado;
+
+            draw_set_color(c_white);
+            draw_text(_px + 16, _ly + 24, _m.nome + " (-" + string(_m.reducao) + "s) | Estoque: " + string(_estoque));
+
+            draw_set_halign(fa_right);
+            draw_set_color(global.dinheiro >= _m.preco ? c_lime : c_red);
+            draw_text(_px + painel_w - 14, _ly + 24, "$" + string(_m.preco));
+            draw_set_halign(fa_left);
+        }
+        draw_set_color(c_white);
     }
 
-    
-    draw_set_halign(fa_center);
     draw_set_valign(fa_middle);
+    draw_set_halign(fa_left);
+    draw_set_color(c_yellow);
+    draw_text(_px + 16, _py + painel_h - 20, "Dinheiro: $" + string(global.dinheiro));
+
+    draw_set_halign(fa_right);
     draw_set_color(c_gray);
-    draw_text(_px + painel_w / 2, _py + painel_h - 20, "Aperte E para sair");
+    draw_text(_px + painel_w - 16, _py + painel_h - 20, "Aperte E para sair");
     draw_set_color(c_white);
     draw_set_halign(fa_left);
     draw_set_valign(fa_top);

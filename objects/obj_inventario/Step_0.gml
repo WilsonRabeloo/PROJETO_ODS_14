@@ -10,7 +10,7 @@ if array_length(global.inventario)>0 and keyboard_check_pressed(ord("I"))
     }
 
 // Abre e fecha o inventário
-if keyboard_check_pressed(ord("I"))
+if (!instance_exists(obj_dialogo) && !(variable_global_exists("posto_aberto") && global.posto_aberto) && keyboard_check_pressed(ord("I")))
 {
     global.menu_aberto = !global.menu_aberto;
     global.podemexe = !global.podemexe
