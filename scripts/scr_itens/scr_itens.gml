@@ -102,6 +102,39 @@ function inventario_adicionar(_id)
     return true;
 }
 
+function inventario_remover(_indice)
+{
+    if (_indice < 0 || _indice >= array_length(global.inventario))
+        return false;
+
+    array_delete(global.inventario, _indice, 1);
+
+    return true;
+}
+
+function consumir_remedio(_tipo)
+{
+    if (_tipo == "basico")
+    {
+        if (!variable_global_exists("remedio_basico") || global.remedio_basico <= 0)
+            return false;
+
+        global.remedio_basico -= 1;
+        return true;
+    }
+
+    if (_tipo == "avancado")
+    {
+        if (!variable_global_exists("remedio_avancado") || global.remedio_avancado <= 0)
+            return false;
+
+        global.remedio_avancado -= 1;
+        return true;
+    }
+
+    return false;
+}
+
 function adicionar_pontos_limpeza(_quantidade)
 {
     if (_quantidade <= 0)
