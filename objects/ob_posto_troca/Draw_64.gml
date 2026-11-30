@@ -47,17 +47,47 @@ if (menu_aberto) {
             draw_set_halign(fa_left);
         }
     } else {
-        draw_text(_px + 20, _py + 60, "Medicamentos (Pessoa B preenche)");
+         var _meds = posto_listar_medicamentos();
+ 
+         for (var i = 0; i < array_length(_meds); i++) {
+         var _m = _meds[i];
+         var _ly = _py + 50 + i * linha_h;
+ 
+         // Nome do medicamento
+         draw_set_color(c_white);
+         draw_text(_px + 20, _ly + linha_h / 2, _m.nome);
+ 
+         // Preço
+         draw_set_halign(fa_right);
+         draw_text(
+             _px + painel_w - 14,
+             _ly + linha_h / 2,
+             "$" + string(_m.preco)
+         );
+ 
+         draw_set_halign(fa_left);
+     }
     }
 
     
-    draw_set_halign(fa_center);
-    draw_set_valign(fa_middle);
-    draw_set_color(c_gray);
-    draw_text(_px + painel_w / 2, _py + painel_h - 20, "Aperte E para sair");
-    draw_set_color(c_white);
-    draw_set_halign(fa_left);
-    draw_set_valign(fa_top);
+      draw_set_halign(fa_center);
+      draw_set_valign(fa_middle);
+      
+      // Dinheiro disponível
+      draw_set_color(c_yellow);
+      draw_text(
+          _px + painel_w / 2,
+          _py + painel_h - 48,
+          "Dinheiro: $" + string(global.dinheiro)
+      );
+      
+      // Instrução para sair
+      draw_set_color(c_gray);
+      draw_text(
+          _px + painel_w / 2,
+          _py + painel_h - 20,
+          "Aperte E para sair"
+      );
 }
 
 draw_set_font(-1);

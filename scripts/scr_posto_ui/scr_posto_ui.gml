@@ -58,12 +58,12 @@ function posto_comprar_remedio(_tipo) {
     global.dinheiro -= _med.preco;
 
     if (_tipo == "basico") {
-        global.remedio_basico += 1;
+        global.estoque_remedio_1 += 1;
         return true;
     }
 
     if (_tipo == "avancado") {
-        global.remedio_avancado += 1;
+        global.estoque_remedio_2 += 1;
         return true;
     }
 

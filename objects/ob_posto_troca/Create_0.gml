@@ -14,4 +14,4 @@ sel_id = "";
 painel_w = 520;
 painel_h = 360;
 linha_h  = 48;
-depth = 1000;
+depth = 200000;

@@ -221,8 +221,6 @@ if (global.pontos_limpeza >= global.meta
     global.jogo_concluido = true;
     ativou = true
 
-    dialogo_pergunta(
-        "Parabéns! Você alcançou a meta de limpeza do rio!",
-        function(_resposta) {}
-    );
+    dialogo_aviso(
+        "Parabéns! Você alcançou a meta de limpeza do rio!");
 } 
