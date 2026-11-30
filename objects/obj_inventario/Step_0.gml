@@ -215,12 +215,11 @@ if (global.menu_aberto && aba == 1)
 }
    
 
-if (global.pontos_limpeza >= global.meta
-    && !global.jogo_concluido && !ativou)
+if (global.pontos_limpeza >= global.meta && !global.jogo_concluido && !ativou)
 {
     global.jogo_concluido = true;
     ativou = true
-
+    show_debug_message("coisou")
     dialogo_aviso(
         "Parabéns! Você alcançou a meta de limpeza do rio!");
 } 
