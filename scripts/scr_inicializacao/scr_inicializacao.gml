@@ -16,3 +16,6 @@
     if (!variable_global_exists("dinheiro")) global.dinheiro = 0;
     if (!variable_global_exists("remedio_basico")) global.remedio_basico = 0;
     if (!variable_global_exists("remedio_avancado")) global.remedio_avancado = 0;
+
+
+global.inicia_musica = true
